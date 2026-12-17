@@ -1,8 +1,8 @@
-Stock Portfolio Tracker
+Stock Portfolio Tracker 📈
 
 About the Project
 
-A simple Python-based Stock Portfolio Tracker that helps users manage their stock investments.
+This is a simple Stock Portfolio Tracker developed using Python as part of my CodeAlpha Internship.
 
 Features
 
@@ -15,8 +15,21 @@ Features
 Technologies Used
 
 - Python
-- VS Code
 
-Project Type
+How to Run
 
-CodeAlpha Python Internship – Task 2
+1. Install Python.
+
+2. Download the project.
+
+3. Open the project folder in VS Code.
+
+4. Open the terminal.
+
+5. Run the command:
+   
+   py stock_tracker.py
+
+Developer
+
+Sethu Prakaash Raj
